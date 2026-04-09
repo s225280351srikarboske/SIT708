@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Quiz App</string>
+    <string name="quiz_app_title">Simple Quiz App</string>
+    <string name="enter_name_message">Enter your name and start the quiz.</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="question_number">Question %1$d</string>
+    <string name="progress_format">Question %1$d/%2$d - %3$d%%</string>
+    <string name="submit">Submit</string>
+    <string name="next">Next</string>
+    <string name="view_result">View Result</string>
+    <string name="score_format">%1$s, your score is %2$d/%3$d</string>
+    <string name="user_name_format">Player: %1$s</string>
+    <string name="take_new_quiz">Take New Quiz</string>
+    <string name="finish">Finish</string>
+    <string name="result_title">Quiz Result</string>
+    <string name="please_select_answer">Please select an answer</string>
+    <string name="correct_answer_message">Correct answer!</string>
+    <string name="wrong_answer_message">Wrong answer!</string>
+</resources>
