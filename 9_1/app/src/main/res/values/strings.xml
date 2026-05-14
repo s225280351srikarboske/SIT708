@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Lost and Found Map</string>
+    <string name="title_home">Lost and Found Map</string>
+    <string name="button_create">Create a new advert</string>
+    <string name="button_show_all">Show all lost and found items</string>
+    <string name="button_show_map">Show on map</string>
+    <string name="title_create">Create Advert</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_location">Location (tap to select)</string>
+    <string name="button_current_location">Get Current Location</string>
+    <string name="button_save">Save</string>
+    <string name="title_map">Map Search</string>
+    <string name="hint_radius">Radius in km</string>
+    <string name="button_filter">Filter Radius</string>
+    <string name="button_show_all_map">Show All</string>
+    <string name="title_list">Advert List</string>
+</resources>
